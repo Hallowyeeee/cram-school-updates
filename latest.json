@@ -1,6 +1,6 @@
 {
-  "version": "0.7.50",
-  "url": "app-0.7.50.bundle.gz",
-  "sha256": "2b7295ea0fce5d83e6942bcb25d1266afccec2a2a5f11ee8c04cc6475dadbfe3",
-  "notes": "才藝班老師薪資、老師與薪資搬進帳務；名冊安親顯示修正"
+  "version": "0.7.51",
+  "url": "app-0.7.51.bundle.gz",
+  "sha256": "9be9127d97ca12a3d078654f924739fbbe833884997362552c8d79b1ff7b8358",
+  "notes": "小勇者更換賽季、紀念櫃、三套新裝備；實體兌換；功課完成通知家長；訂餐價格一次加減 5 元"
 }
