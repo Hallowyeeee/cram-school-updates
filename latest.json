@@ -1,6 +1,6 @@
 {
-  "version": "0.7.49",
-  "url": "app-0.7.49.bundle.gz",
-  "sha256": "44912b7841647f3912951cad4bb26cda85876ca0a66b9082dc4ea77ca2c7927f",
-  "notes": "帳務所有紀錄照算（拿掉開始用系統收費）；管理者手機也能加課、老師可看本月課表"
+  "version": "0.7.50",
+  "url": "app-0.7.50.bundle.gz",
+  "sha256": "2b7295ea0fce5d83e6942bcb25d1266afccec2a2a5f11ee8c04cc6475dadbfe3",
+  "notes": "才藝班老師薪資、老師與薪資搬進帳務；名冊安親顯示修正"
 }
