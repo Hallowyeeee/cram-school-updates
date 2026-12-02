@@ -1,6 +1,6 @@
 {
-  "version": "0.7.53",
-  "url": "app-0.7.53.bundle.gz",
-  "sha256": "f97259188df900d0d49e56e7e94f8eb7a27a09772a74ae698aa00a8d0d1f8506",
-  "notes": "兄弟姊妹配對、通知全家一起；老師手機看本月薪資；史詩強化變強"
+  "version": "0.7.54",
+  "url": "app-0.7.54.bundle.gz",
+  "sha256": "b3a42301f5dd533070738d92bc9f7e99bb1b62e9b6dd878fb3115a241c63c1dc",
+  "notes": "家長可以自己改基本資料；名冊家長修改紀錄"
 }
