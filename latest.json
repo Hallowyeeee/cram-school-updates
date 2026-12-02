@@ -1,6 +1,6 @@
 {
-  "version": "0.7.54",
-  "url": "app-0.7.54.bundle.gz",
-  "sha256": "b3a42301f5dd533070738d92bc9f7e99bb1b62e9b6dd878fb3115a241c63c1dc",
-  "notes": "家長可以自己改基本資料；名冊家長修改紀錄"
+  "version": "0.7.55",
+  "url": "app-0.7.55.bundle.gz",
+  "sha256": "a29070247c6546ab6e61736b85417a23df11ba9fccadd6b2cf52faf35044e031",
+  "notes": "加課改成單純加課；訂餐一次訂好幾個、備註加錢、月總表可刪、手機版排版"
 }
