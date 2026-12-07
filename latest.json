@@ -1,6 +1,6 @@
 {
-  "version": "0.7.58",
-  "url": "app-0.7.58.bundle.gz",
-  "sha256": "d78d2988423277bd4ec3f079e41c78bcde816faaccab4549f989b4401d237dbf",
-  "notes": "新增活動（海報、報名、登入跳出）；往下拉重新整理、點名自動同步；小勇者拿掉考卷難易度"
+  "version": "0.7.59",
+  "url": "app-0.7.59.bundle.gz",
+  "sha256": "12937fdd5b5ba022525488c5a5409466b4d99f602c4b7e794c52af43ebcfdab3",
+  "notes": "家長使用說明網頁；主畫面圖示自動帶連線代碼"
 }
