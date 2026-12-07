@@ -1,6 +1,6 @@
 {
-  "version": "0.7.59",
-  "url": "app-0.7.59.bundle.gz",
-  "sha256": "12937fdd5b5ba022525488c5a5409466b4d99f602c4b7e794c52af43ebcfdab3",
-  "notes": "家長使用說明網頁；主畫面圖示自動帶連線代碼"
+  "version": "0.7.60",
+  "url": "app-0.7.60.bundle.gz",
+  "sha256": "e8dc5fe296bccbb65dc8478485c83a5a3aaf84d12bc178d0f49b7f57edf2bf8c",
+  "notes": "小勇者背包改版：選擇合成、鎖住裝備"
 }
