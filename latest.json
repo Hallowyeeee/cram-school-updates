@@ -1,6 +1,6 @@
 {
-  "version": "0.7.61",
-  "url": "app-0.7.61.bundle.gz",
-  "sha256": "c6f0c344cb96c4f1627eab0d0f4f133d8a57a8c7716eac6d44941743c587f0bb",
-  "notes": "老師手機月曆課表、手機停課；小勇者合成翻卡、大成功；後台看得到誰拿到稱號；手機答題藍框修正"
+  "version": "0.7.62",
+  "url": "app-0.7.62.bundle.gz",
+  "sha256": "308e3cf54d5d68ec75b8d5096add4e48e6bc200f9c435b9ae2ed3fce4ae86cbd",
+  "notes": "英文小練習每題 5 秒、新增不限時練習；首頁沒點名提醒列出全部、停課按鈕改紅色"
 }
