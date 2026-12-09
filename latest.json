@@ -1,6 +1,6 @@
 {
-  "version": "0.7.60",
-  "url": "app-0.7.60.bundle.gz",
-  "sha256": "e8dc5fe296bccbb65dc8478485c83a5a3aaf84d12bc178d0f49b7f57edf2bf8c",
-  "notes": "小勇者背包改版：選擇合成、鎖住裝備"
+  "version": "0.7.61",
+  "url": "app-0.7.61.bundle.gz",
+  "sha256": "c6f0c344cb96c4f1627eab0d0f4f133d8a57a8c7716eac6d44941743c587f0bb",
+  "notes": "老師手機月曆課表、手機停課；小勇者合成翻卡、大成功；後台看得到誰拿到稱號；手機答題藍框修正"
 }
