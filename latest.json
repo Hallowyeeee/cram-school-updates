@@ -1,6 +1,6 @@
 {
-  "version": "0.7.62",
-  "url": "app-0.7.62.bundle.gz",
-  "sha256": "308e3cf54d5d68ec75b8d5096add4e48e6bc200f9c435b9ae2ed3fce4ae86cbd",
-  "notes": "英文小練習每題 5 秒、新增不限時練習；首頁沒點名提醒列出全部、停課按鈕改紅色"
+  "version": "0.7.63",
+  "url": "app-0.7.63.bundle.gz",
+  "sha256": "d4da52deff0e249777ac23a3eb87dbe50246e67071995f9cd2d49947e688cf34",
+  "notes": "小勇者練習分出排行榜、限時練習先倒數3秒；跳出視窗置中；背包合成依稀有度全選；角色頁顯示紀念徽章；修正iPhone安親點名反白一半"
 }
